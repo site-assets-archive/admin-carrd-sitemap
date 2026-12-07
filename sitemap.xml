@@ -1,52 +1,33 @@
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
-
-    <url>
-        <loc>https://enriquehernandez.art/</loc>
-        <xhtml:link rel="alternate" hreflang="es" href="https://enriquehernandez.art/" />
-        <xhtml:link rel="alternate" hreflang="en" href="https://en.enriquehernandez.art/" />
-    </url>
-
-    <url>
-        <loc>https://en.enriquehernandez.art/</loc>
-        <xhtml:link rel="alternate" hreflang="es" href="https://enriquehernandez.art/" />
-        <xhtml:link rel="alternate" hreflang="en" href="https://en.enriquehernandez.art/" />
-    </url>
-
-    <url>
-        <loc>https://musica.enriquehernandez.art/</loc>
-        <xhtml:link rel="alternate" hreflang="es" href="https://musica.enriquehernandez.art/" />
-        <xhtml:link rel="alternate" hreflang="en" href="https://music.enriquehernandez.art/" />
-    </url>
-
-    <url>
-        <loc>https://music.enriquehernandez.art/</loc>
-        <xhtml:link rel="alternate" hreflang="es" href="https://musica.enriquehernandez.art/" />
-        <xhtml:link rel="alternate" hreflang="en" href="https://music.enriquehernandez.art/" />
-    </url>
-
-    <url>
-        <loc>https://escritos.enriquehernandez.art/</loc>
-    </url>
-
-    <url>
-        <loc>https://cartas.enriquehernandez.art/</loc>
-    </url>
-
-    <url>
-        <loc>https://portrait-scenes.enriquehernandez.art/</loc>
-    </url>
-
-    <url>
-        <loc>https://theuncanny.enriquehernandez.art/</loc>
-    </url>
-
-    <url>
-        <loc>https://texturalanatomy.enriquehernandez.art/</loc>
-    </url>
-
-    <url>
-        <loc>https://dualvoices.enriquehernandez.art/</loc>
-    </url>
-
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://enriquehernandez.art/</loc>
+  </url>
+  <url>
+    <loc>https://en.enriquehernandez.art/</loc>
+  </url>
+  <url>
+    <loc>https://musica.enriquehernandez.art/</loc>
+  </url>
+  <url>
+    <loc>https://music.enriquehernandez.art/</loc>
+  </url>
+  <url>
+    <loc>https://escritos.enriquehernandez.art/</loc>
+  </url>
+  <url>
+    <loc>https://cartas.enriquehernandez.art/</loc>
+  </url>
+  <url>
+    <loc>https://portrait-scenes.enriquehernandez.art/</loc>
+  </url>
+  <url>
+    <loc>https://theuncanny.enriquehernandez.art/</loc>
+  </url>
+  <url>
+    <loc>https://texturalanatomy.enriquehernandez.art/</loc>
+  </url>
+  <url>
+    <loc>https://dualvoices.enriquehernandez.art/</loc>
+  </url>
 </urlset>
